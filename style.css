@@ -167,7 +167,44 @@ nav a:hover { color: var(--text); }
   flex: none;
 }
 
-.links { display: flex; gap: 1.25rem; font-size: 0.9375rem; }
+.links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; font-size: 0.9375rem; }
+
+.cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  margin-top: 1.6rem;
+}
+.cta .links { margin: 0; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 2.75rem;
+  padding: 0.55rem 1.05rem;
+  border: 1px solid var(--text);
+  border-radius: 6px;
+  background: var(--text);
+  color: var(--bg);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+}
+.btn:hover { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.btn svg { width: 1.05rem; height: 1.05rem; flex: none; }
+.btn-meta {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  opacity: 0.7;
+  padding-left: 0.55rem;
+  border-left: 1px solid currentColor;
+}
+#contact .btn { margin-top: 1.25rem; }
 .intro .links a { color: var(--text); }
 
 /* Sections */
@@ -323,6 +360,30 @@ footer {
   .meta span + span::before { content: "·"; margin-right: 0.75rem; }
   .year { margin-bottom: 0.2rem; }
   footer { flex-direction: column; gap: 0.25rem; }
+
+}
+
+/* Comfortable touch targets (about 44px) on phones and any touch screen */
+
+@media (max-width: 640px), (pointer: coarse) {
+  .masthead { margin-bottom: 1.25rem; row-gap: 0.25rem; }
+  nav { gap: 0.25rem 1.1rem; }
+  nav a,
+  .links a,
+  .actions a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+  }
+  .theme-toggle { width: 2.75rem; height: 2.75rem; margin: 0 -0.75rem 0 -0.4rem; }
+  .actions { gap: 0 1.25rem; }
+  .actions + .actions, .stack + .actions { margin-top: -0.25rem; }
+  .cta { gap: 0.75rem 1.25rem; }
+  .contact a { overflow-wrap: anywhere; }
+  /* Bigger tap area for linked project names without shifting the layout */
+  .list a.name { position: relative; }
+  .list a.name::after { content: ""; position: absolute; inset: -0.7rem -0.4rem; }
+  figure { margin-left: 0; margin-right: 0; }
 }
 
 /* Print: a one-glance résumé */
@@ -330,7 +391,7 @@ footer {
 @media print {
   :root { --bg: #fff; --text: #000; --muted: #333; --faint: #666; --rule: #ccc; }
   .page { padding: 0; max-width: none; }
-  nav, .skip, figure, .actions, .theme-toggle { display: none; }
+  nav, .skip, figure, .actions, .theme-toggle, .btn { display: none; }
   section { margin-top: 1.5rem; }
   .entry, .list li, .job { break-inside: avoid; padding: 0.7rem 0; }
   a { text-decoration: none; }
