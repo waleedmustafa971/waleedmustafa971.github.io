@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Waleed Mustafa - Resume</title>
+<meta name="author" content="Waleed Mustafa">
+<meta name="description" content="Resume of Waleed Mustafa, Software Engineer, Applied AI, Dubai">
+<style>
+  @page { size: A4; margin: 14mm 16mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10pt;
+    line-height: 1.38;
+    color: #111;
+  }
+  h1 { font-size: 20pt; margin: 0; letter-spacing: 0.2px; }
+  .title { font-size: 11.5pt; margin: 2px 0 4px; }
+  .contact { margin: 0; font-size: 9.5pt; }
+  .contact a { color: #111; text-decoration: none; }
+  h2 {
+    font-size: 10.5pt;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin: 13px 0 5px;
+    padding-bottom: 2px;
+    border-bottom: 1px solid #111;
+  }
+  p { margin: 0 0 4px; }
+  ul { margin: 2px 0 7px; padding-left: 15px; }
+  li { margin: 0 0 2.5px; }
+  .row { display: flex; justify-content: space-between; gap: 12px; }
+  .row b { font-weight: bold; }
+  .when { white-space: nowrap; }
+  .skills p { margin-bottom: 2.5px; }
+  .proj { margin: 0 0 4px; }
+  .entry { break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<h1>Waleed Mustafa</h1>
+<p class="title">Software Engineer, Applied AI</p>
+<p class="contact">Dubai, United Arab Emirates | waleedalkhateeb060@gmail.com | linkedin.com/in/waleed-mustafa-7b380917a | github.com/waleedmustafa971 | waleedmustafa971.github.io</p>
+
+<h2>Summary</h2>
+<p>Software engineer with 7 years of experience building web, mobile and AI products. I build LLM agents with tool use, structured outputs, human approval steps and evaluation suites, and I ship production React Native apps and full-stack systems in TypeScript and Python. Experienced with Arabic and right-to-left interfaces.</p>
+
+<h2>Skills</h2>
+<div class="skills">
+<p><b>AI and machine learning:</b> LLM agents, tool calling, structured outputs, MCP, evaluation and regression suites, on-device inference (Gemma, Qwen, Gemini), computer vision (YOLOv8/v11, EasyOCR, MediaPipe), scikit-learn, LightGBM, statsmodels, PyTorch</p>
+<p><b>Programming languages:</b> TypeScript, JavaScript, Python, Java, PHP, SQL</p>
+<p><b>Frontend and mobile:</b> React, Next.js, React Native, Redux Toolkit, Vite, Tailwind CSS</p>
+<p><b>Backend:</b> Node.js, Express, NestJS, FastAPI, Flask, Spring Boot, Laravel, Socket.io, REST APIs</p>
+<p><b>Databases:</b> PostgreSQL, MongoDB, MySQL, Oracle, DuckDB, SQLite</p>
+<p><b>Cloud and DevOps:</b> AWS (S3, Translate, Device Farm), Firebase, Vercel, Docker, GitHub Actions, Codemagic</p>
+</div>
+
+<h2>Experience</h2>
+
+<div class="entry">
+<div class="row"><span><b>Software Engineer</b>, FocalSoft IT Solutions, Dubai, UAE</span><span class="when">Sep 2022 - Present</span></div>
+<ul>
+  <li>Built Max, a UAE super app: social media (reels, stories, live streaming, calls, encrypted messaging), food delivery (one React Native codebase shipped as customer, restaurant and rider apps) and classifieds, plus the Node.js and MongoDB API, admin panels and CI builds on GitHub Actions, Codemagic and AWS Device Farm.</li>
+  <li>Built a vehicle recognition pipeline with YOLOv8/v11 and EasyOCR that reads Arabic and English licence plates and vehicle colour. Moving inference to local hardware cut processing time from 11 seconds to 3-4 seconds per vehicle.</li>
+  <li>Shipped React Native field apps to Google Play and TestFlight: a waste-collection driver app (QR bin scanning, photo proof, signatures, GPS) and a workforce attendance app (GPS check-in, face verification, Emirates ID scanning).</li>
+  <li>Built Zenoxy DigiHealth, an online medical platform in Laravel with appointment booking, video consultations, patient records and an online pharmacy.</li>
+  <li>Designed and tuned an Oracle 11g business system. Indexing, query optimisation and stored procedures cut query times by about 60%.</li>
+</ul>
+</div>
+
+<div class="entry">
+<div class="row"><span><b>Full-stack Developer</b>, Riwaq for Educational Services, Khartoum, Sudan</span><span class="when">Oct 2020 - May 2022</span></div>
+<ul>
+  <li>Built more than 12 education platforms in React and Flask, including student enrolment, grade management and automated report generation.</li>
+  <li>Built REST APIs with JWT authentication, and analytics dashboards with Chart.js and D3.js.</li>
+</ul>
+</div>
+
+<div class="entry">
+<div class="row"><span><b>Data Analyst (Freelance)</b>, AZ Tech, Khartoum, Sudan</span><span class="when">Aug 2020 - Oct 2020</span></div>
+<ul>
+  <li>Collected, organised and interpreted statistical data to support client decisions.</li>
+</ul>
+</div>
+
+<div class="entry">
+<div class="row"><span><b>Software Engineer</b>, Red-Sea International for Developing and Investing, Sudan</span><span class="when">Sep 2019 - Sep 2020</span></div>
+<ul>
+  <li>Designed, built and tested end-user applications, and maintained and extended existing software.</li>
+</ul>
+</div>
+
+<div class="entry">
+<div class="row"><span><b>ICT Teacher (Part-time)</b>, Brilliance International Schools, Khartoum, Sudan</span><span class="when">Sep 2019 - Mar 2020</span></div>
+</div>
+
+<h2>Projects</h2>
+
+<div class="entry proj">
+<div class="row"><span><b>FORGE-0</b>, Meta AI Developer Hackathon</span><span class="when">2026</span></div>
+<ul><li>Debugging agent that tests competing hypotheses in an offline sandbox and opens a GitHub pull request only after an independent verifier passes. 0 false fix claims in 117 benchmark runs, at about $0.07 per investigation. Python, GitHub Actions. github.com/waleedmustafa971/forge-0-hackathon</li></ul>
+</div>
+
+<div class="entry proj">
+<div class="row"><span><b>NexusOps</b>, agent platform for business operations</span><span class="when">2026</span></div>
+<ul><li>Multi-tenant platform where a supervisor agent routes requests to specialist agents. Every tool call is checked against agent policy and user role, high-risk actions wait for human approval, and 37 regression evaluations replay through the real agents. Next.js, NestJS, MongoDB, MCP.</li></ul>
+</div>
+
+<div class="entry proj">
+<div class="row"><span><b>QuietQuorum</b>, Google #BuildHybridAI 2026 hackathon</span><span class="when">2026</span></div>
+<ul><li>Interview analysis with hybrid on-device and cloud Gemini. Original notes stay on the device, and every finding cites approved source quotes. 61 automated and 16 browser workflow checks. React, TypeScript, Firebase AI Logic. quietquorum-358a5.web.app</li></ul>
+</div>
+
+<div class="entry proj">
+<div class="row"><span><b>YAQIZ</b>, Dubai Chamber Create AI Agents Championship</span><span class="when">2026</span></div>
+<ul><li>Payment-fraud agent for UAE small businesses over email and WhatsApp, in Arabic and English. Code-based rules set a risk floor the model cannot lower, and a person approves every action. 16 of 16 test invoices and 117 of 117 checks correct. Next.js, Claude tool use. yaqiz-iota.vercel.app</li></ul>
+</div>
+
+<div class="entry proj">
+<div class="row"><span><b>THARA</b>, Sudan food-security modelling</span><span class="when">2026</span></div>
+<ul><li>Data pipeline with provenance on every value, eight statistical and machine learning models, and a bilingual English and Arabic interface. 86 pytest and 50 Playwright tests. Python, FastAPI, DuckDB, LightGBM, React. github.com/waleedmustafa971/THARA</li></ul>
+</div>
+
+<div class="entry proj">
+<div class="row"><span><b>Sudan DevKit</b>, offline-first developer tooling</span><span class="when">2026</span></div>
+<ul><li>Downloads npm, pnpm, Yarn and Composer dependencies once into a SHA-256 verified store, installs offline and shares projects as portable bundles. No runtime dependencies. Node.js, SQLite. sudan-devkit.vercel.app</li></ul>
+</div>
+
+<div class="entry proj">
+<div class="row"><span><b>React Surgeon</b>, open-source npm package</span><span class="when">2026</span></div>
+<ul><li>Local AI bug fixer for React apps that reports a fix only after typecheck, lint, tests, build and a Playwright browser replay pass. TypeScript, Qwen 2.5 Coder. github.com/waleedmustafa971/React-surgeon</li></ul>
+</div>
+
+<h2>Education</h2>
+<div class="row"><span><b>Bachelor of Science in Computer Science</b>, College of Information Technology, Karary University, Sudan</span><span class="when">2014 - Dec 2018</span></div>
+<p>Second Class (Honours)</p>
+
+<h2>Certifications</h2>
+<ul>
+  <li>Claude Code in Action, Anthropic, 2026</li>
+  <li>Data Science Orientation, Coursera, 2023</li>
+  <li>Oracle Cloud Infrastructure Architecture, Oracle, 2021</li>
+  <li>Google Analytics, Google, 2021</li>
+</ul>
+
+</body>
+</html>

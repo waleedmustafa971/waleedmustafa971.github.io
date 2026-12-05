@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waleed Mustafa · Software Engineer, Applied AI</title>
+<meta name="description" content="Software engineer in Dubai. I build AI products that show their evidence, and the web and mobile apps around them.">
+<link rel="canonical" href="https://waleedmustafa971.github.io/">
+<meta property="og:title" content="Waleed Mustafa · Software Engineer, Applied AI">
+<meta property="og:description" content="AI agents that prove their work, React Native apps in production, and offline-first tools. Dubai.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://waleedmustafa971.github.io/">
+<meta property="og:image" content="https://waleedmustafa971.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Waleed Mustafa, Software Engineer, Applied AI, Dubai">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  try {
+    var t = localStorage.getItem("theme");
+    if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+  } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<div class="page">
+
+<header class="intro">
+  <div class="masthead">
+    <h1>Waleed Mustafa <span class="ar" lang="ar" dir="rtl">وليد مصطفى</span></h1>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <button type="button" class="theme-toggle" aria-label="Switch to dark mode">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+      </button>
+    </nav>
+  </div>
+
+  <p class="lede">Software engineer, applied AI, in Dubai. I build AI systems that have to show their evidence before anyone trusts them, and the web and mobile products around them.</p>
+
+  <p>For four years I've been at FocalSoft, building the Max super app, React Native apps that field teams use every day, and a computer-vision pipeline that reads Arabic and English licence plates. On my own time I build agents that verify their work instead of guessing, and tools for places with bad internet, like an offline package manager for developers in Sudan.</p>
+
+  <p class="status"><span class="dot" aria-hidden="true"></span>Open to applied AI and product engineering roles, in Dubai or remote.</p>
+
+  <p class="links">
+    <a href="https://github.com/waleedmustafa971">GitHub</a>
+    <a href="https://www.linkedin.com/in/waleed-mustafa-7b380917a/">LinkedIn</a>
+    <a href="mailto:waleedalkhateeb060@gmail.com">Email</a>
+    <a href="Waleed-Mustafa-Resume.pdf">Résumé (PDF)</a>
+  </p>
+</header>
+
+<main>
+
+<section id="work" aria-labelledby="work-h">
+  <h2 id="work-h" class="label">Selected work</h2>
+
+  <article class="entry">
+    <div class="meta">
+      <span>2026</span>
+      <span>Meta AI hackathon</span>
+    </div>
+    <div class="body">
+      <h3>FORGE-0</h3>
+      <p class="sub">A debugger that has to prove a fix before it opens a pull request.</p>
+      <p>When a test fails, most AI fixers take the first plausible explanation and write a patch. FORGE-0 has the model propose several competing explanations, each with a prediction for how the code should behave, then runs experiments in an offline sandbox to rule the wrong ones out. An independent verifier re-runs the whole suite on a fresh copy. Only then does it open a pull request, and the description is the evidence: what was considered, what was tested, what passed.</p>
+      <ul class="facts">
+        <li><b>0</b> false fix claims in 117 benchmark runs, scored by hidden tests</li>
+        <li><b>38 / 39</b> defects fixed on an open-weights model after a pre-registered re-run</li>
+        <li>About <b>$0.07</b> per investigation</li>
+      </ul>
+      <p class="stack">Python · Muse Spark (structured outputs) · Offline sandbox · GitHub Actions</p>
+      <p class="actions">
+        <a href="https://github.com/waleedmustafa971/forge-0-hackathon">Repository</a>
+        <a href="https://github.com/waleedmustafa971/forge-0-demo/pulls?q=is%3Apr">Live pull requests</a>
+        <a href="https://youtu.be/xHabGt0sN4g">3-minute demo</a>
+      </p>
+    </div>
+  </article>
+
+  <article class="entry">
+    <div class="meta">
+      <span>2026</span>
+      <span>Personal</span>
+    </div>
+    <div class="body">
+      <h3>NexusOps</h3>
+      <p class="sub">An operations platform where agents do real work through permissioned tools.</p>
+      <figure>
+        <img src="images/nexusops.webp" width="1440" height="900" loading="lazy" alt="NexusOps overview dashboard with job, invoice and agent task metrics, pending approvals and agent activity">
+      </figure>
+      <p>Built for field-service companies. A supervisor routes each request to an operations, finance, support, HR or integration agent. Every tool call is checked against the agent's policy and the user's role, high-risk actions like sending email or raising an invoice wait for a manager, and every run leaves an ordered trace. It ships with a deterministic mock model, so the whole system, evaluations included, runs without an API key.</p>
+      <ul class="facts">
+        <li><b>37</b> regression cases replayed through the real agents in dry-run mode</li>
+        <li>Deny-by-default access control across <b>8</b> roles, with tenant isolation</li>
+        <li>Connectors for REST, OpenAPI, Postgres, MySQL, SQL Server, MongoDB, Gmail and Outlook, with encrypted credentials</li>
+      </ul>
+      <p class="stack">Next.js 16 · NestJS 11 · MongoDB · Zod · OpenAI / Anthropic / Gemini · MCP</p>
+    </div>
+  </article>
+
+  <article class="entry">
+    <div class="meta">
+      <span>2026</span>
+      <span>#BuildHybridAI</span>
+    </div>
+    <div class="body">
+      <h3>QuietQuorum</h3>
+      <p class="sub">Interview analysis that keeps the original notes on the device.</p>
+      <figure>
+        <img src="images/quietquorum.webp" width="1440" height="950" loading="lazy" alt="QuietQuorum findings view: each finding lists supporting quotes and counterevidence from interview participants">
+      </figure>
+      <p>Built for Google's #BuildHybridAI 2026 hackathon on Firebase AI Logic. It's for community organisers and researchers: on-device Gemini pulls exact quotes from private notes, a person reviews and redacts them, and only approved excerpts go to the cloud model. Every finding links back to the quotes behind it, including the people it leaves out: four participants prefer Saturday, and the two who can't attend stay visible.</p>
+      <ul class="facts">
+        <li>Hybrid inference: on-device for raw notes, cloud only for approved evidence</li>
+        <li>Works offline after the first visit</li>
+        <li><b>61</b> automated checks and <b>16</b> browser workflow checks</li>
+      </ul>
+      <p class="stack">React · TypeScript · Firebase AI Logic · IndexedDB · Service worker</p>
+      <p class="actions">
+        <a href="https://quietquorum-358a5.web.app/">Live app</a>
+        <a href="https://devpost.com/software/quietquorum">Devpost</a>
+        <a href="https://github.com/waleedmustafa971/quietquorum">Repository</a>
+      </p>
+    </div>
+  </article>
+
+  <article class="entry">
+    <div class="meta">
+      <span>2026</span>
+      <span>Dubai Chamber</span>
+    </div>
+    <div class="body">
+      <h3>YAQIZ <span class="ar" lang="ar" dir="rtl">يقظ</span></h3>
+      <p class="sub">An agent that checks a payment request before the money leaves.</p>
+      <p>Built for the Dubai Chamber's Create AI Agents Championship. It sits on a small company's invoice inbox and WhatsApp Business number and investigates requests in Arabic and English: a changed IBAN, a look-alike domain, a tampered VAT total, pressure to pay today. Rules written in code set a minimum risk level that the model can raise but never lower, and a person approves every outreach, hold and release.</p>
+      <ul class="facts">
+        <li><b>16 / 16</b> test invoices and <b>117 / 117</b> checks correct, including scanned Arabic PDFs</li>
+        <li>Reads UAE tax invoices, credit notes and Peppol PINT AE e-invoices</li>
+        <li>Invoice and message content is treated as evidence, never as instructions</li>
+      </ul>
+      <p class="stack">Next.js 16 · TypeScript · Claude tool use · WhatsApp Cloud API</p>
+      <p class="actions">
+        <a href="https://yaqiz-iota.vercel.app">Live demo</a>
+      </p>
+    </div>
+  </article>
+
+  <article class="entry">
+    <div class="meta">
+      <span>2026</span>
+      <span>FocalSoft</span>
+    </div>
+    <div class="body">
+      <h3>Max</h3>
+      <p class="sub">A UAE super app: social, food delivery and classifieds.</p>
+      <p>Built at FocalSoft and shipped to beta testers. Max Social has reels, stories, live streaming, calls and messaging. Max Food is one React Native codebase built as three apps, for customers, restaurants and riders, with live rider tracking and dispatch. Max Market is the classifieds app. I also own the Express and MongoDB API behind them, the admin panels, and the release pipeline.</p>
+      <ul class="facts">
+        <li><b>248</b> commits across mobile, backend, admin and CI</li>
+        <li>Messages encrypted at rest, translation into every language Amazon Translate supports, in-stream ads with creator revenue sharing</li>
+        <li>Android builds on GitHub Actions, iOS on Codemagic, tested on AWS Device Farm</li>
+      </ul>
+      <p class="stack">React Native · TypeScript · Redux Toolkit · Node / Express · MongoDB · Socket.io · Agora · AWS</p>
+      <p class="actions">
+        <a href="https://maxsocialapp.com">maxsocialapp.com</a>
+      </p>
+    </div>
+  </article>
+
+  <article class="entry">
+    <div class="meta">
+      <span>2026</span>
+      <span>Personal</span>
+    </div>
+    <div class="body">
+      <h3>THARA</h3>
+      <p class="sub">Food-security modelling for Sudan that labels its own uncertainty.</p>
+      <figure>
+        <img src="images/thara.webp" width="1440" height="900" loading="lazy" alt="THARA overview: official IPC figures for Sudan, projections, a trend chart of people in Phase 3 or worse, and model early-warning estimates labelled separately">
+      </figure>
+      <p>Brings together openly licensed humanitarian, market, climate, conflict and displacement data, keeps the source of every value, and runs eight models on top: Bayesian risk, spatial, price and displacement forecasts, an allocation optimiser and scenarios. Outputs are marked as estimates and the system never declares famine, because only the IPC can. The interface works in English and Arabic, right to left, with offline maps.</p>
+      <ul class="facts">
+        <li><b>86</b> pytest and <b>50</b> Playwright tests, covering 12 pages in both themes and in Arabic</li>
+        <li>Immutable raw snapshots with SHA-256 manifests</li>
+      </ul>
+      <p class="stack">Python · FastAPI · DuckDB · statsmodels · scikit-learn · LightGBM · React 19 · MapLibre</p>
+      <p class="actions">
+        <a href="https://github.com/waleedmustafa971/THARA">Repository</a>
+      </p>
+    </div>
+  </article>
+
+  <article class="entry">
+    <div class="meta">
+      <span>2026</span>
+      <span>Open source</span>
+    </div>
+    <div class="body">
+      <h3>Sudan DevKit</h3>
+      <p class="sub">Offline-first developer tooling. Build anywhere, even offline.</p>
+      <figure>
+        <img src="images/devkit.webp" width="1440" height="900" loading="lazy" alt="Sudan DevKit website: Development shouldn't depend on connectivity">
+      </figure>
+      <p>Internet in Sudan is expensive and unreliable, and modern development assumes it isn't. DevKit downloads npm, pnpm, Yarn or Composer dependencies once into a verified local store, installs projects offline, and moves them between machines as portable bundles. Delta bundles and split files are small enough to send over WhatsApp, and a classroom mode serves a whole lab from one laptop.</p>
+      <ul class="facts">
+        <li>No runtime dependencies: the core uses only the Node standard library, so DevKit itself installs offline</li>
+        <li>npm publisher signatures verified offline</li>
+        <li>English and Arabic, at <b>$0</b> recurring infrastructure cost</li>
+      </ul>
+      <p class="stack">Node.js · node:sqlite · SQLite FTS5 · Vanilla JS</p>
+      <p class="actions">
+        <a href="https://sudan-devkit.vercel.app">Website</a>
+        <a href="https://github.com/waleedmustafa971/sudan-devkit">Repository</a>
+      </p>
+    </div>
+  </article>
+</section>
+
+<section aria-labelledby="more-h">
+  <h2 id="more-h" class="label">More projects</h2>
+  <ul class="list">
+    <li>
+      <span class="year">2026</span>
+      <div>
+        <a class="name" href="https://github.com/waleedmustafa971/React-surgeon">React Surgeon</a>
+        <p>Click a broken element in your React app and a small local model writes the fix. It only reports "fixed" after typecheck, lint, tests, build and a real browser replay pass. Published on npm.</p>
+      </div>
+    </li>
+    <li>
+      <span class="year">2026</span>
+      <div>
+        <span class="name">DrawDay</span>
+        <p>Monthly pay applications for construction subcontractors. AI reads the foreman's field updates and proposes amounts with quoted evidence; the billing math stays deterministic. Spring Boot, React and QuickBooks sync.</p>
+      </div>
+    </li>
+    <li>
+      <span class="year">2026</span>
+      <div>
+        <a class="name" href="https://tessiv.vercel.app/">Tessiv</a>
+        <p>An Android security app with Gemma running on the phone, so you can ask what your apps can access without anything leaving the device.</p>
+      </div>
+    </li>
+    <li>
+      <span class="year">2026</span>
+      <div>
+        <span class="name">Visual Agent</span>
+        <p>Webcam gesture control for the desktop, on-device with MediaPipe. It only acts when exactly one face is present, and its gesture logic is locked by recorded replay tests.</p>
+      </div>
+    </li>
+    <li>
+      <span class="year">2026</span>
+      <div>
+        <span class="name">Please Remain Offline</span>
+        <p>A psychological horror game in Godot, set in a 2003 telecom exchange. Five shifts, four endings, a save system and a scripted test suite for every shift. In private playtest.</p>
+        <figure class="small">
+          <img src="images/remain-offline.webp" width="1280" height="720" loading="lazy" alt="Please Remain Offline: the Meridian OS support queue showing the night supervisor's account restoration procedure">
+        </figure>
+      </div>
+    </li>
+    <li>
+      <span class="year">2025</span>
+      <div>
+        <span class="name">PrimeTech Attendance</span>
+        <p>At FocalSoft. React Native attendance for a field workforce: GPS check-in, face verification and Emirates ID scanning. Android and iOS ship from separate release tracks.</p>
+      </div>
+    </li>
+    <li>
+      <span class="year">2025</span>
+      <div>
+        <span class="name">AGWM Driver App</span>
+        <p>At FocalSoft. For waste-collection drivers in Dubai: scan a bin's QR code, capture photo proof and signatures, and log the trip with GPS.</p>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<section id="experience" aria-labelledby="exp-h">
+  <h2 id="exp-h" class="label">Experience</h2>
+
+  <div class="job">
+    <span class="year">2022 – Now</span>
+    <div>
+      <h3>Software Engineer <span class="at">FocalSoft IT Solutions, Dubai</span></h3>
+      <ul>
+        <li>Built a vehicle recognition pipeline with YOLOv8/v11 and EasyOCR that reads Arabic and English plates and vehicle colour. Moving inference onto local hardware cut processing from 11 s to 3–4 s per vehicle.</li>
+        <li>Built the Max super app (social, food delivery and classifieds): React Native apps, the Node/MongoDB API, admin panels and release pipelines.</li>
+        <li>Shipped React Native apps for field teams, including waste-collection drivers and workforce attendance, to Google Play and TestFlight.</li>
+        <li>Built Zenoxy DigiHealth, an online medical platform in Laravel: appointments, video consultations, patient records and an online pharmacy.</li>
+        <li>Designed and tuned an Oracle 11g business system: schema, stored procedures, and indexing that cut query times by about 60%.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <span class="year">2020 – 2022</span>
+    <div>
+      <h3>Full-stack Developer <span class="at">Riwaq for Educational Services, Khartoum</span></h3>
+      <ul>
+        <li>Built more than a dozen education platforms in React and Flask, including student enrolment, grading and report generation, used daily by students and staff.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <span class="year">2019 – 2020</span>
+    <div>
+      <h3>Software Engineer <span class="at">Red-Sea International, Sudan</span></h3>
+      <p class="more">Also: freelance data analyst at AZ Tech (2020), ICT teacher at Brilliance International Schools (2019–2020), IT intern at Sudatel (2018).</p>
+    </div>
+  </div>
+
+  <div class="job">
+    <span class="year">Education</span>
+    <div>
+      <h3>B.Sc. Computer Science <span class="at">College of Information Technology, Karary University, 2014 – 2018</span></h3>
+      <p class="more">Certifications: Claude Code in Action, Anthropic (2026) · Oracle Cloud Infrastructure Architecture (2021) · Google Analytics (2021)</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="contact-h">
+  <h2 id="contact-h" class="label">Contact</h2>
+  <p class="contact">Email me at <a href="mailto:waleedalkhateeb060@gmail.com">waleedalkhateeb060@gmail.com</a> or send a message on <a href="https://www.linkedin.com/in/waleed-mustafa-7b380917a/">LinkedIn</a>. My résumé is <a href="Waleed-Mustafa-Resume.pdf">here as a PDF</a>, and code is on <a href="https://github.com/waleedmustafa971">GitHub</a>. I'm in Dubai (GST, UTC+4) and happy to work on-site, hybrid or remote.</p>
+</section>
+
+</main>
+
+<footer>
+  <span>Waleed Mustafa, Dubai</span>
+  <span>Updated December 2026</span>
+</footer>
+
+</div>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.querySelector(".theme-toggle");
+    var mq = window.matchMedia("(prefers-color-scheme: dark)");
+    function current() { return root.dataset.theme || (mq.matches ? "dark" : "light"); }
+    function label() {
+      btn.setAttribute("aria-label", current() === "dark" ? "Switch to light mode" : "Switch to dark mode");
+    }
+    btn.addEventListener("click", function () {
+      var next = current() === "dark" ? "light" : "dark";
+      root.dataset.theme = next;
+      try { localStorage.setItem("theme", next); } catch (e) {}
+      label();
+    });
+    mq.addEventListener("change", label);
+    label();
+  })();
+</script>
+</body>
+</html>
